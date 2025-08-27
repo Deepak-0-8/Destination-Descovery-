@@ -1,0 +1,46 @@
+.container {
+    width: 90%;
+    margin: 0 auto;
+}
+.destinations {
+    padding: 2em 0;
+    text-align: center;
+}
+
+
+
+.destination-cards {
+    display: flex;
+    justify-content: center;
+    gap: 1em;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 8px 8px rgba(0,0,0,0.1);
+    padding: 1em;
+    max-width: 300px;
+}
+
+.card img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+.card h3 {
+    margin-top: 0.5em;
+}
+h1{
+    color:rgb(246, 96, 171);
+    border-radius: 8px;
+    background: linear-gradient(90deg, hsla(89, 60%, 87%, 1) 0%, hsla(34, 100%, 70%, 1) 50%, hsla(197, 74%, 56%, 1) 100%);
+    }
+footer {
+    background: linear-gradient(90deg, hsla(89, 60%, 87%, 1) 0%, hsla(34, 100%, 70%, 1) 50%, hsla(197, 74%, 56%, 1) 100%);
+    padding: 1em ;
+    text-align: center;
+    
+}

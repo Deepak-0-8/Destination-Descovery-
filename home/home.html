@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore the World </title>
+    <link rel="stylesheet" href="home.css">
+    <link rel="stylesheet" href="manu_bar.css">
+
+<body>
+    <header>
+        <nav>
+            <div class="container">
+                <i>
+                    <h1 style="color: black;">Destination Discovery</h1><i>
+                        <ul>
+                            <li><a href="#home">Home</a></li>
+                            <li><a href="#destinations">Destinations</a></li>
+                            <li><a href="#search">Search</a></li>
+                            <li><a href="#contact">Contact</a></li>
+                        </ul>
+            </div>
+        </nav>
+    </header>
+    <div id="mySidenav" class="sidenav">
+        <a href="javascript:void(0)" class="closebtn" onclick="closeNav()">&times;</a>
+        <a href="india/india.home.html">India</a>
+        <a href="america/amerika_home.html">America</a>
+        <a href="china/ch/china.home.html">china</a>
+        <a href="russia/russ.home.html">Russia</a>
+        <a href="japan/japan_home.html">Japan</a>
+        <a href="london/london_home.html">London</a>
+        <a href="dubai project/dubai.home.html">Dubai</a>
+        <a href="#">Pakistan</a>
+    </div>
+    <span style="font-size:30px;cursor:pointer" onclick="openNav()">&#9776;</span>
+
+    <script>
+        function openNav() {
+            document.getElementById("mySidenav").style.width = "250px";
+        }
+
+        function closeNav() {
+            document.getElementById("mySidenav").style.width = "0";
+        }
+    </script>
+    <section id="home" class="hero">
+        <div class="container">
+            <h2 style="color: black;">Discover Your Next Adventure</h2>
+            <p style="color: black;">Find amazing places to visit and make your travel dreams come true.</p>
+            <a href="#search" class="cta-button">Start Searching</a>
+        </div>
+    </section>
+    <section id="destinations" class="destinations">
+        <div class="container">
+            <!-- <h2>Top Destinations</h2> -->
+            <div class="destination-cards">
+                <div class="card">
+                    <img src="famous pic/the-red-fort-new-delhi.jpg" alt="India">
+                    <h3>India</h3>
+                    <p>India, a South Asian country, is known for its diverse culture, history, and geography. India has
+                        a rich heritage, home to ancient civilizations like the Indus Valley. Today, it's one of the
+                        fastest-growing economies and a major global player.</p>
+                </div>
+                <div class="card">
+                    <img src="famous pic/usa-best-places-new-york.jpg" alt="America">
+                    <h3>America</h3>
+                    <p>America, or the United States, is a large and diverse country in North America, known for its
+                        cultural and economic influence globally. It has 50 states and is a world leader in technology,
+                        entertainment, and military power. The U.S. is a melting pot of cultures, founded on principles
+                        of democracy and freedom..</p>
+                </div>
+                <div class="card">
+                    <img src="famous pic/pakistan.jpeg" alt="Pakistan">
+                    <h3>Pakistan</h3>
+                    <p>Pakistan is a Muslim-majority country in South Asia that was created in 1947 after the partition
+                        of the Indian sub-continent.
+                        Pakistan is a middle power nation with the sixth-largest standing armed forces in the world.
+                    </p>
+                </div>
+
+
+
+                <div class="card">
+                    <img src="famous pic/rusia.jpg" alt="Russia'">
+                    <h3>Rusia</h3>
+                    <p>Russia, the largest country in the world, occupies one-tenth of all the land on Earth. It spans
+                        11 time zones across two continents (Europe and Asia) and has coasts on three oceans (the
+                        Atlantic, Pacific, and Arctic). T</p>
+                </div>
+                <div class="card">
+                    <img src="famous pic/landon.jpg" alt="Landon">
+                    <h3>Landon</h3>
+                    <p> London is the capital city of the United Kingdom. It is the U.K.'s largest metropolis and its
+                        economic, transportation, and cultural centre. London is also among the oldest of the world's
+                        great cities, with its history spanning nearly two millennia.</p>
+                </div>
+                <div class="card">
+                    <img src="famous pic/chainaa.jpeg" alt="China">
+                    <h3>china</h3>
+                    <p>China, the world's most populous country, is a major global power with a rich cultural history
+                        and rapid economic growth. It plays a central role in global trade, technology, and politics.
+                        China is home to one of the world's oldest civilizations
+                    </p>
+                </div>
+                <div class="card">
+                    <img src="famous pic/japan.jpg" alt="Japan">
+                    <h3>Japan</h3>
+                    <p>japan is an island country in East Asia, made up of four main islands and nearly 4,000 smaller
+                        islands. It's bordered by Russia, China, North Korea, South Korea, Taiwan, the Sea of Japan, the
+                        Sea of Okhotsk, and the East China Sea</p>
+                </div>
+                <div class="card">
+                    <img src="famous pic/dubai-palm-island-1.jpg" alt="Dubai">
+                    <h3>Dubai</h3>
+                    <p>Dubai is the most populous city in the United Arab Emirates and the capital of the Emirate of
+                        Dubai, the most populated of the country's seven emirates. ...
+                        Dubai was founded in the 19th century as a fishing village.</p>
+                </div>
+                <div class="card">
+                    <img src="famous pic/Merlion_Park signapur.jpg" alt="signapur">
+                    <h3>Singapore</h3>
+                    <p>Singapore, officially the Republic of Singapore, is a sovereign country as well as a city-state.
+                        It is an island state at the southern end of the Malay Peninsula in Asia, between the Straits of
+                        Malacca and the South China Sea.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="search" class="search">
+        <div class="container">
+            <h2>Find Your Next Trip</h2>
+
+            <form>
+                <label for="destination">Destination:</label>
+                <input type="text" id="destination" name="destination" placeholder="Enter a city or country" required >
+
+                <label for="dates">Dates:</label>
+                <input type="text" id="dates" name="dates" placeholder="e.g., June 1 - June 15" required>
+
+                <button type ="submit">Search</button>
+            </form>
+        </div>
+    </section>
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Contact Us</h2>
+            <form>
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="message">Message:</label>
+                <textarea id="message" name="message" rows="4" required></textarea>
+
+                <button type="submit">Send</button>
+            </form>
+        </div>
+    </section>
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Explore the World. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+
+</html>
